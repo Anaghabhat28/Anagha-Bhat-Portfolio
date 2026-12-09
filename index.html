@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anagha Bhat Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><span class="monogram">AB</span><span>J Anagha Bhat</span></a>
+    <button class="icon-btn menu-btn" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a class="link active" href="index.html" aria-current="page">Home</a>
+      <a class="link" href="resume.html">Resume</a>
+      <a class="link" href="biodata.html">Bio-data</a>
+      <a class="link" href="contact.html">Contact</a>
+      <button class="icon-btn" id="theme-toggle" type="button">Dark mode</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Computer Science and Engineering student &middot; 3rd year B.E.</p>
+      <h1>J Anagha Bhat</h1>
+      <p class="role">Aspiring Software Developer</p>
+      <h2 style="font-size:1.1rem;margin-top:24px">About me</h2>
+      <p class="lede" style="margin-top:8px">I am J Anagha Bhat, a passionate Computer Science and Engineering student at Canara Engineering College, Bantwal. I am interested in software development, web technologies, artificial intelligence and emerging technologies.</p>
+      <p class="lede">I enjoy learning new technologies, solving programming problems and developing innovative solutions to real-world problems. I aspire to build a successful career as a Software Developer.</p>
+      <div class="actions">
+        <a class="btn" href="resume.html">View resume</a>
+        <a class="btn ghost" href="biodata.html">Open bio-data</a>
+      </div>
+    </div>
+
+    <aside class="snapshot" aria-labelledby="snap-title">
+      <img class="portrait" src="photo.jpeg" alt="Portrait of J Anagha Bhat">
+      <h2 id="snap-title">Quick facts</h2>
+      <dl>
+        <dt>Degree</dt><dd>B.E. in CSE, 3rd year</dd>
+        <dt>College</dt><dd>Canara Engineering College, Bantwal</dd>
+        <dt>CGPA</dt><dd>8.48</dd>
+        <dt>Interests</dt><dd>Software development, web, AI</dd>
+        <dt>Award</dt><dd>2nd Prize, Arthaton 2026</dd>
+        <dt>Email</dt><dd>anaghabhat2006@gmail.com</dd>
+        <dt>Phone</dt><dd>9901616928</dd>
+      </dl>
+    </aside>
+  </section>
+
+  <section class="explore" aria-label="Pages">
+    <a href="resume.html">
+      <h3>Resume</h3>
+      <p>Education, skills, projects, internships, certifications and achievements.</p>
+    </a>
+    <a href="biodata.html">
+      <h3>Bio-data</h3>
+      <p>Personal and academic particulars in a simple two-column table.</p>
+    </a>
+    <a href="contact.html">
+      <h3>Contact</h3>
+      <p>Email, phone, LinkedIn and GitHub, with a copy button for the email address.</p>
+    </a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>&copy; <span id="year">2026</span> J Anagha Bhat</span>
+    
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
